@@ -1,6 +1,6 @@
 ---
 title: "Décisions en attente"
-date: 2026-11-29
+date: 2026-11-30
 url: /veille/attente/
 sitemap:
   disable: true
