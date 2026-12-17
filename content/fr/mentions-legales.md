@@ -24,9 +24,12 @@ description: "Mentions légales de GLADS — Guillaume Laurent Architecture Dév
 
 Ce site est hébergé par **GitHub Pages**, service de **GitHub, Inc.** (filiale de Microsoft Corporation), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis — téléphone : +1 877 448 4820 — [github.com](https://github.com).
 
-### Test de débit : speed.glads-code.fr
+### Tests de débit : speed.glads-code.fr et speed.k8s.glads.fr
 
-Le service de test de débit [speed.glads-code.fr](https://speed.glads-code.fr) est hébergé par **GLADS** elle-même, sur un serveur qu'elle exploite en France (coordonnées ci-dessus, rubrique « Éditeur du site »).
+Deux services de test de débit sont proposés :
+
+- [speed.glads-code.fr](https://speed.glads-code.fr) est hébergé par **GLADS** elle-même, sur un serveur qu'elle exploite en France (coordonnées ci-dessus, rubrique « Éditeur du site ») ;
+- [speed.k8s.glads.fr](https://speed.k8s.glads.fr) est exploité par GLADS sur le cloud d'**Infomaniak Network SA** (coordonnées ci-dessous), dans un centre de données situé en Suisse.
 
 ### Partenaire infrastructure : Infomaniak
 
@@ -60,11 +63,11 @@ Vous pouvez vous y opposer à tout moment : ce choix est enregistré dans votre 
 
 Le site étant hébergé sur GitHub Pages, GitHub, Inc. enregistre l'adresse IP de chaque visiteur dans ses journaux techniques, afin d'assurer la sécurité et le bon fonctionnement du service. GLADS n'a pas accès à ces journaux. Ces données peuvent être traitées aux États-Unis ; GitHub, Inc. est certifiée au titre du cadre de protection des données UE–États-Unis (Data Privacy Framework). Pour en savoir plus : [déclaration de confidentialité de GitHub](https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement).
 
-### Test de débit (speed.glads-code.fr)
+### Tests de débit (speed.glads-code.fr et speed.k8s.glads.fr)
 
-Le test de débit repose sur le logiciel libre [LibreSpeed](https://github.com/librespeed/speedtest). Il ne dépose aucun cookie, n'utilise aucun outil de mesure d'audience et ne conserve aucun résultat : le débit mesuré n'est affiché qu'à vous. Pour fonctionner, le test échange des données entre votre navigateur et le serveur de GLADS, qui voit donc votre adresse IP.
+Les deux tests de débit reposent sur le logiciel libre [LibreSpeed](https://github.com/librespeed/speedtest). Ils ne déposent aucun cookie, n'utilisent aucun outil de mesure d'audience et ne conservent aucun résultat : le débit mesuré n'est affiché qu'à vous. Pour fonctionner, le test échange des données entre votre navigateur et le serveur qui l'héberge, qui voit donc votre adresse IP.
 
-Comme tout serveur web, celui de GLADS enregistre dans ses journaux techniques l'adresse IP, la date et les pages demandées, afin d'assurer la sécurité et le bon fonctionnement du service. Ces journaux restent sur le serveur de GLADS, ne sont transmis à personne et sont supprimés au bout de **30 jours** au plus. Base légale : intérêt légitime de GLADS à sécuriser son service.
+Comme tout serveur web, ces serveurs enregistrent dans leurs journaux techniques l'adresse IP, la date et les pages demandées, afin d'assurer la sécurité et le bon fonctionnement du service. Ces journaux restent sur les serveurs exploités par GLADS (en France pour speed.glads-code.fr, en Suisse chez Infomaniak pour speed.k8s.glads.fr, pays reconnu par la Commission européenne comme offrant un niveau de protection adéquat), ne sont transmis à personne et sont supprimés au bout de **30 jours** au plus. Base légale : intérêt légitime de GLADS à sécuriser son service.
 
 ### Vos données transmises par email
 
