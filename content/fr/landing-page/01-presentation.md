@@ -1,5 +1,5 @@
 ---
-title: Plus de 15 ans d'expertise à votre service
+title: Plus de 15 ans d'expérience de nos consultants à votre service
 weight: 10
 ---
 
