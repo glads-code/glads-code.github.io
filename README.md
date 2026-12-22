@@ -22,3 +22,18 @@ Site Hugo (gabarits propres dans `layouts/`, sans thème ; police auto-hébergé
 - **Expire le 2027-09-25** : avant cette date, mettre à jour `Expires:` (un an au plus) et re-signer :
   `gpg --local-user '47396D7E43F4792C2CF89E2BE33DF3F3AAF30EA9!' --clearsign` sur le texte non signé.
 - À re-signer aussi après tout changement de clé ou d'adresse de la clé publique.
+
+## Fiche contact (static/glads.vcf)
+
+vCard 3.0 (la mieux importée par iOS et Android), téléchargée par le bouton
+« Enregistrer le contact ». Ne pas la modifier à la main : changer
+`scripts/vcard/lignes.txt` (une propriété par ligne, `PHOTO` remplacée par le
+logo), puis régénérer :
+
+```bash
+go run scripts/vcard/photo.go static/img/icon-512.png /tmp/glads.jpg 85
+go run scripts/vcard/assemble.go scripts/vcard/lignes.txt /tmp/glads.jpg > static/glads.vcf
+```
+
+`assemble.go` replie les lignes à 75 octets et écrit en CRLF (exigé par la
+RFC, comme le garde `.gitattributes`). Mettre à jour `REV` à chaque changement.
