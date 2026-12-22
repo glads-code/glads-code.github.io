@@ -26,7 +26,7 @@ Un logiciel métier, une application web ou un produit SaaS doit durer. GLADS co
 
 - **Applications sur mesure et SaaS** : logiciels métier, applications web, solutions cloud natives.
 - **Intégration de systèmes** : API REST, gRPC, architectures événementielles.
-- **Optimisation des bases de données** : PostgreSQL, SQL Server, Oracle, jusqu'à 40 % de gain de performance.
+- **Optimisation des bases de données** : PostgreSQL, SQL Server, Oracle, pour de meilleures performances.
 - **Reprise de projets existants** : stabilisation, tests, remise à niveau technique.
 
 ## Notre démarche

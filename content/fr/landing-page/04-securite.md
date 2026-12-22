@@ -9,5 +9,5 @@ params:
 
 - **Cybersécurité et audits avancés** — Vulnérabilités classées par gravité, avec leur correction
 - **Déploiement Cloud Azure & Kubernetes** — Monitoring temps réel avec Datadog
-- **Haute disponibilité SLA 99,9%** — Architectures résilientes, conçues pour limiter les temps d'arrêt
+- **Haute disponibilité** — Architectures résilientes visant 99,9 % de disponibilité, conçues pour limiter les temps d'arrêt
 - **Formation & transfert de compétences** — Montée en compétences CI/CD, sécurité et DevOps
