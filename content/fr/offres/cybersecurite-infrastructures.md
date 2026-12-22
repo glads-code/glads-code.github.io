@@ -24,10 +24,10 @@ Une faille ou une panne coûte cher, en argent comme en confiance. GLADS place l
 
 ## Ce que nous faisons
 
-- **Audits de cybersécurité** : applications, infrastructures et pratiques, avec jusqu'à 70 % de vulnérabilités critiques en moins après correction.
+- **Audits de cybersécurité** : applications, infrastructures et pratiques, avec un plan de correction par ordre de priorité.
 - **Sécurisation des applications** : revue de code, gestion des secrets, authentification, chiffrement.
 - **Cloud et Kubernetes** : déploiement sur Azure, Kubernetes ou cloud souverain, supervision en temps réel.
-- **Haute disponibilité** : architectures résilientes visant un SLA de 99,9 %, jusqu'à 70 % de temps d'arrêt en moins.
+- **Haute disponibilité** : architectures résilientes visant un SLA de 99,9 %, conçues pour limiter les temps d'arrêt.
 - **Formation** : montée en compétences de vos équipes en sécurité, CI/CD et DevOps.
 
 ## Notre démarche
