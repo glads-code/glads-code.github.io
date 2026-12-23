@@ -31,6 +31,10 @@ Deux services de test de débit sont proposés :
 - [speed.glads-code.fr](https://speed.glads-code.fr) est hébergé par **GLADS** elle-même, sur un serveur qu'elle exploite en France (coordonnées ci-dessus, rubrique « Éditeur du site ») ;
 - [speed.k8s.glads.fr](https://speed.k8s.glads.fr) est exploité par GLADS sur le cloud d'**Infomaniak Network SA** (coordonnées ci-dessous), dans un centre de données situé en Suisse.
 
+### Tableau blanc : draw.glads-code.fr
+
+[draw.glads-code.fr](https://draw.glads-code.fr) est hébergé par **GLADS** elle-même, sur un serveur qu'elle exploite en France (coordonnées ci-dessus, rubrique « Éditeur du site »).
+
 ### Partenaire infrastructure : Infomaniak
 
 **Infomaniak Network SA**, Rue Eugène-Marziano 25, 1227 Les Acacias (Genève), Suisse — téléphone : +41 22 820 35 44 — [www.infomaniak.com](https://www.infomaniak.com).
@@ -68,6 +72,14 @@ Le site étant hébergé sur GitHub Pages, GitHub, Inc. enregistre l'adresse IP 
 Les deux tests de débit reposent sur le logiciel libre [LibreSpeed](https://github.com/librespeed/speedtest). Ils ne déposent aucun cookie, n'utilisent aucun outil de mesure d'audience et ne conservent aucun résultat : le débit mesuré n'est affiché qu'à vous. Pour fonctionner, le test échange des données entre votre navigateur et le serveur qui l'héberge, qui voit donc votre adresse IP.
 
 Comme tout serveur web, ces serveurs enregistrent dans leurs journaux techniques l'adresse IP, la date et les pages demandées, afin d'assurer la sécurité et le bon fonctionnement du service. Ces journaux restent sur les serveurs exploités par GLADS (en France pour speed.glads-code.fr, en Suisse chez Infomaniak pour speed.k8s.glads.fr, pays reconnu par la Commission européenne comme offrant un niveau de protection adéquat), ne sont transmis à personne et sont supprimés au bout de **30 jours** au plus. Base légale : intérêt légitime de GLADS à sécuriser son service.
+
+### Tableau blanc (draw.glads-code.fr)
+
+Le tableau blanc repose sur le logiciel libre [Excalidraw](https://github.com/excalidraw/excalidraw) (licence MIT), installé par GLADS sur son propre serveur en France, sans lien avec l'éditeur d'Excalidraw. Il ne dépose aucun cookie, n'utilise aucun outil de mesure d'audience et ne charge aucune ressource depuis un site tiers. Vos dessins restent dans votre navigateur (stockage local) : ils ne sont pas envoyés au serveur, sauf en collaboration.
+
+En collaboration, les modifications sont chiffrées dans votre navigateur avant d'être relayées par le serveur de GLADS aux autres participants ; la clé de chiffrement reste dans le lien de la salle, que le serveur ne reçoit pas. Le serveur ne peut donc pas lire les dessins et n'en garde rien : la salle disparaît quand le dernier participant la quitte. Il voit l'adresse IP des participants.
+
+Comme tout serveur web, ce serveur enregistre dans ses journaux techniques l'adresse IP, la date et les pages demandées, afin d'assurer la sécurité et le bon fonctionnement du service. Ces journaux restent sur le serveur de GLADS en France, ne sont transmis à personne et sont supprimés au bout de **30 jours** au plus. Base légale : intérêt légitime de GLADS à sécuriser son service.
 
 ### Vos données transmises par email
 
