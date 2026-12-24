@@ -3,7 +3,7 @@ title: Secteurs d'expérience
 weight: 55
 ---
 
-Secteurs dans lesquels Guillaume Laurent, fondateur de GLADS, a mené des missions de développement, d'architecture ou de conduite de projets informatiques :
+Secteurs dans lesquels le fondateur de GLADS a mené des missions de développement, d'architecture ou de conduite de projets informatiques :
 
 <div class="sectors-grid">
   <div class="sector-badge">

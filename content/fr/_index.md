@@ -10,5 +10,5 @@ params:
   hero_slogan: "Concevons ensemble l'informatique de demain"
   cta_text: "Démarrer un projet"
   # « GLADS en bref » : faits repris tels quels par les moteurs et les IA.
-  en_bref: "GLADS est un cabinet de conseil informatique (EURL) fondé et dirigé par Guillaume Laurent, basé à Saint-Maximin-la-Sainte-Baume (Var). Il s'adresse aux PME, ETI et éditeurs dans trois domaines : l'architecture logicielle, le développement sur mesure (C#/.NET, Go, Rust) et la cybersécurité. Guillaume Laurent a plus de 15 ans d'expérience en développement logiciel, en architecture de systèmes d'information et en gestion de projets informatiques, dont en grands groupes. GLADS intervient en PACA et partout en France."
+  en_bref: "GLADS est un cabinet de conseil informatique (EURL) basé à Saint-Maximin-la-Sainte-Baume (Var). Il s'adresse aux PME, ETI et éditeurs dans trois domaines : l'architecture logicielle, le développement sur mesure (C#/.NET, Go, Rust) et la cybersécurité. Son fondateur a plus de 15 ans d'expérience en développement logiciel, en architecture de systèmes d'information et en gestion de projets informatiques, dont en grands groupes. GLADS intervient en PACA et partout en France."
 ---
