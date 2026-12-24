@@ -22,14 +22,14 @@ Un logiciel métier, une application web ou un produit SaaS doit durer. GLADS co
 - Les **porteurs de projet SaaS** qui veulent un produit fiable dès sa première version.
 - Les équipes qui doivent **intégrer plusieurs systèmes** (ERP, CRM, services tiers).
 
-## Ce que nous faisons
+## Prestations
 
 - **Applications sur mesure et SaaS** : logiciels métier, applications web, solutions cloud natives.
 - **Intégration de systèmes** : API REST, gRPC, architectures événementielles.
 - **Bases de données** : modélisation, optimisation et administration (PostgreSQL, SQL Server, Oracle).
 - **Reprise de projets existants** : stabilisation, tests, remise à niveau technique.
 
-## Notre démarche
+## Démarche
 
 1. **Cadrage** : besoins, priorités et contraintes, découpés en livraisons courtes.
 2. **Développement itératif** : une version utilisable à chaque étape, testée automatiquement.

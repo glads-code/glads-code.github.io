@@ -22,7 +22,7 @@ Une faille ou une panne coûte cher, en argent comme en confiance. GLADS place l
 - Les organisations soumises à des **exigences fortes** (santé, industrie, données sensibles).
 - Les équipes qui migrent vers le **cloud** ou **Kubernetes** et veulent le faire proprement.
 
-## Ce que nous faisons
+## Prestations
 
 - **Audits de cybersécurité** : applications, infrastructures et pratiques, avec un plan de correction par ordre de priorité.
 - **Sécurisation des applications** : revue de code, gestion des secrets, authentification, chiffrement.
@@ -30,7 +30,7 @@ Une faille ou une panne coûte cher, en argent comme en confiance. GLADS place l
 - **Haute disponibilité** : architectures résilientes (redondance, supervision, reprise après incident), dimensionnées selon la disponibilité dont vous avez besoin.
 - **Formation** : montée en compétences de vos équipes en sécurité, CI/CD et DevOps.
 
-## Notre démarche
+## Démarche
 
 1. **Périmètre** : ce qui doit être protégé et contre quoi.
 2. **Audit** : analyse technique et entretiens.

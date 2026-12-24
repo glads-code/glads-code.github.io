@@ -4,7 +4,7 @@ weight: 40
 params:
   page: /offres/cybersecurite-infrastructures/
   icon: bi-shield-lock
-  description: "La sécurité et la fiabilité de vos systèmes vitaux placées au cœur de nos intégrations cloud."
+  description: "La sécurité et la fiabilité de vos systèmes vitaux placées au cœur des intégrations cloud."
 ---
 
 - **Cybersécurité et audits avancés** — Vulnérabilités classées par gravité, avec leur correction

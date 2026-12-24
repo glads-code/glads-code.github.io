@@ -99,7 +99,7 @@ Conformément au Règlement (UE) 2016/679 (RGPD) et à la loi Informatique et Li
 
 ## Liens d'affiliation
 
-La section « Notre Infrastructure » de la page d'accueil contient des liens d'affiliation vers Infomaniak : GLADS peut percevoir une commission si vous souscrivez à une offre après avoir suivi ces liens, sans surcoût pour vous. La bannière est servie par ce site ; aucun traceur n'est déposé avant que vous ne cliquiez.
+La section « Infrastructure cloud » de la page d'accueil contient des liens d'affiliation vers Infomaniak : GLADS peut percevoir une commission si vous souscrivez à une offre après avoir suivi ces liens, sans surcoût pour vous. La bannière est servie par ce site ; aucun traceur n'est déposé avant que vous ne cliquiez.
 
 ## Liens hypertextes
 

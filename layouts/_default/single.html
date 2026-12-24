@@ -70,7 +70,7 @@
                 <a href="{{ printf "mailto:contact@glads.fr?subject=%s" (replace (urlquery .Title) "+" "%20") | safeURL }}" class="btn-primary">Me contacter {{ partial "icon.html" "bi/arrow-right" }}</a>
                 {{ partial "contact-actions.html" . }}
             </div>
-            <h2>Nos autres offres</h2>
+            <h2>Autres offres</h2>
             <ul>
                 {{ range where (where .Site.RegularPages "Section" "offres") "Permalink" "ne" .Permalink }}
                 <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>

@@ -22,14 +22,14 @@ Votre application ralentit, chaque évolution coûte plus cher que la précéden
 - Les **éditeurs et startups** qui lancent un produit SaaS et veulent une base saine dès le départ.
 - Les **DSI** qui ont besoin d'un regard extérieur avant un choix structurant.
 
-## Ce que nous faisons
+## Prestations
 
 - **Audit et expertise technique** : analyse du code, de l'architecture, de la base de données et des pratiques de l'équipe, puis plan d'action priorisé par valeur et par risque.
 - **Feuille de route technologique** : alignement des choix techniques sur vos objectifs business, estimation des chantiers et séquencement.
 - **Architectures modulaires** : CQRS, Event Sourcing, microservices ou monolithe modulaire, selon ce dont vous avez réellement besoin, sans complexité inutile.
 - **Accompagnement DevOps** : intégration et déploiement continus, infrastructure as code, automatisation.
 
-## Notre démarche
+## Démarche
 
 1. **Échange initial** (gratuit) pour comprendre votre contexte et vos contraintes.
 2. **Audit** : quelques jours d'analyse sur site ou à distance.
