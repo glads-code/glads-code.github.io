@@ -9,5 +9,5 @@ params:
 
 - **Applications sur mesure & SaaS** — Logiciels métier, applications web, solutions cloud natives
 - **Intégration de systèmes** — API RESTful, gRPC et architectures événementielles
-- **Optimisation des bases de données** — PostgreSQL, SQL Server, Oracle, pour de meilleures performances
+- **Bases de données** — Modélisation, optimisation et administration (PostgreSQL, SQL Server, Oracle)
 - **Technologies maîtrisées** — C#/.NET, GoLang, Rust, C

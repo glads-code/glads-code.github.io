@@ -5,14 +5,14 @@ description: "Audit technique, feuille de route et architecture logicielle (CQRS
 weight: 10
 faq:
   - q: "Combien de temps dure un audit ?"
-    r: "De quelques jours à deux semaines selon la taille du système."
+    r: "En général de quelques jours à deux semaines, selon la taille du système ; la durée est fixée avec vous avant de commencer."
   - q: "Intervenez-vous à distance ?"
     r: "Oui, partout en France. Les rendez-vous sur site sont possibles dans le Var, les Bouches-du-Rhône et en région PACA."
   - q: "Travaillez-vous avec des équipes existantes ?"
     r: "Oui, l'objectif est aussi de transmettre les compétences à vos équipes."
 ---
 
-**Un audit d'architecture GLADS dure de quelques jours à deux semaines selon la taille du système. Il livre une cartographie de l'existant, des recommandations chiffrées et un plan d'action priorisé.**
+**Un audit d'architecture GLADS dure en général de quelques jours à deux semaines, selon la taille du système. Il livre une cartographie de l'existant, des recommandations chiffrées et un plan d'action priorisé.**
 
 Votre application ralentit, chaque évolution coûte plus cher que la précédente, ou vous devez choisir une architecture pour un nouveau produit ? GLADS vous aide à prendre ces décisions techniques en connaissance de cause, avec l'expérience de son fondateur : plus de 15 ans en développement et en architecture logicielle, dont en grands groupes.
 

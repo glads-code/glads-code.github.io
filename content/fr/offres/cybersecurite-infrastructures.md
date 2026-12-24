@@ -5,7 +5,7 @@ description: "Audit de cybersécurité, sécurisation des applications, cloud Az
 weight: 30
 faq:
   - q: "Faites-vous des tests d'intrusion ?"
-    r: "Les audits combinent analyse de configuration, revue de code et tests ciblés, dans un cadre défini avec vous."
+    r: "Les audits combinent analyse de configuration, revue de code et tests ciblés, dans un cadre défini par écrit avec vous (périmètre, dates, autorisations)."
   - q: "Travaillez-vous avec un cloud souverain ?"
     r: "Oui, en particulier avec Infomaniak, hébergeur suisse, partenaire de GLADS."
   - q: "Pouvez-vous former nos équipes ?"
@@ -27,7 +27,7 @@ Une faille ou une panne coûte cher, en argent comme en confiance. GLADS place l
 - **Audits de cybersécurité** : applications, infrastructures et pratiques, avec un plan de correction par ordre de priorité.
 - **Sécurisation des applications** : revue de code, gestion des secrets, authentification, chiffrement.
 - **Cloud et Kubernetes** : déploiement sur Azure, Kubernetes ou cloud souverain, supervision en temps réel.
-- **Haute disponibilité** : architectures résilientes visant un SLA de 99,9 %, conçues pour limiter les temps d'arrêt.
+- **Haute disponibilité** : architectures résilientes (redondance, supervision, reprise après incident), dimensionnées selon la disponibilité dont vous avez besoin.
 - **Formation** : montée en compétences de vos équipes en sécurité, CI/CD et DevOps.
 
 ## Notre démarche

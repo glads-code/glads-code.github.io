@@ -9,10 +9,10 @@ faq:
   - q: "Pouvez-vous reprendre un logiciel existant ?"
     r: "Oui, après un audit rapide pour évaluer son état et les risques."
   - q: "À qui appartient le code ?"
-    r: "À vous. Le code source et la documentation vous sont livrés."
+    r: "Le contrat vous cède les droits sur le code écrit pour vous ; les bibliothèques tierces gardent leur propre licence. Le code source et la documentation vous sont livrés."
 ---
 
-**GLADS développe des logiciels métier, des applications web et des SaaS en C#/.NET, Go et Rust, par livraisons courtes. Le code source et la documentation vous appartiennent et vous sont livrés.**
+**GLADS développe des logiciels métier, des applications web et des SaaS en C#/.NET, Go et Rust, par livraisons courtes. Le code source et la documentation vous sont livrés, avec les droits sur le code écrit pour vous.**
 
 Un logiciel métier, une application web ou un produit SaaS doit durer. GLADS conçoit et développe des logiciels maintenables, testés et performants, en C#/.NET, Go, Rust ou C.
 
@@ -26,7 +26,7 @@ Un logiciel métier, une application web ou un produit SaaS doit durer. GLADS co
 
 - **Applications sur mesure et SaaS** : logiciels métier, applications web, solutions cloud natives.
 - **Intégration de systèmes** : API REST, gRPC, architectures événementielles.
-- **Optimisation des bases de données** : PostgreSQL, SQL Server, Oracle, pour de meilleures performances.
+- **Bases de données** : modélisation, optimisation et administration (PostgreSQL, SQL Server, Oracle).
 - **Reprise de projets existants** : stabilisation, tests, remise à niveau technique.
 
 ## Notre démarche
@@ -36,7 +36,7 @@ Un logiciel métier, une application web ou un produit SaaS doit durer. GLADS co
 3. **Mise en production** : déploiement automatisé, supervision, documentation.
 4. **Maintenance et évolutions** : selon vos besoins.
 
-## Nos engagements
+## Principes de travail
 
 - Code lisible, testé et documenté, que vos équipes peuvent reprendre.
 - Des choix technologiques justifiés, sans dépendance inutile.
