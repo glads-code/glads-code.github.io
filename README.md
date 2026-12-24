@@ -4,8 +4,8 @@ Site Hugo (gabarits propres dans `layouts/`, sans thème ; police auto-hébergé
 
 ## Section /veille/ (non référencée)
 
-- Pages de travail publiées pour être lues depuis les notifications ntfy : résumés quotidiens (`/veille/resumes/AAAA-MM-JJ/`) et revues des projets (`/veille/projets/AAAA-MM-JJ-HHh/`). Sommaire : `/veille/`.
-- Source : dépôt privé `glads-code/veille-techno`. Import : `scripts/sync-veille.sh <clone veille-techno>`, puis commit et push.
+- Résumés quotidiens de veille (`/veille/resumes/AAAA-MM-JJ/`), publiés pour être lus depuis les notifications ntfy. Sommaire : `/veille/`.
+- Source : dépôt privé `glads-code/veille-techno`. Import : `scripts/sync-veille.sh <clone veille-techno>`, puis commit et push. Les revues des projets et la liste des décisions en attente restent dans le dépôt privé : le script ne les importe pas.
 - Non référencées : `<meta name="robots" content="noindex, nofollow">` (layout `layouts/veille/single.html`), `sitemap.disable` dans chaque page, aucun lien depuis le menu ou le pied de page.
 - Pas de `Disallow` dans robots.txt : il empêcherait Google de lire la balise noindex, et une URL bloquée mais découverte peut quand même être indexée.
 - Ces pages sont publiques : n'y mettre aucun secret ni donnée personnelle.

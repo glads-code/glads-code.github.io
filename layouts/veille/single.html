@@ -176,7 +176,7 @@
             GLADS
         </a>
         <a href="{{ "veille/" | relURL }}" class="back-link">
-            {{ partial "icon.html" "bi/arrow-left" }} Veille et revues
+            {{ partial "icon.html" "bi/arrow-left" }} Veille technologique
         </a>
     </nav>
 
@@ -189,10 +189,6 @@
             <h2>Résumés quotidiens</h2>
             <ul>
                 {{ range sort (where $pages "File.Dir" "like" "resumes") "File.BaseFileName" "desc" }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
-            </ul>
-            <h2>Revues des projets</h2>
-            <ul>
-                {{ range sort (where $pages "File.Dir" "like" "projets") "File.BaseFileName" "desc" }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
             </ul>
             {{ end }}
         </div>

@@ -1,11 +1,9 @@
 ---
-title: "Veille et revues"
+title: "Veille technologique"
 url: /veille/
 sommaire: true
 sitemap:
   disable: true
 ---
 
-Pages de travail de GLADS : résumés quotidiens de veille technologique et revues des projets. Elles ne sont pas référencées par les moteurs de recherche.
-
-**[Décisions en attente](/veille/attente/)** : la liste des propositions à trancher.
+Résumés quotidiens de la veille technologique de GLADS. Ces pages ne sont pas référencées par les moteurs de recherche.
