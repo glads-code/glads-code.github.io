@@ -24,6 +24,10 @@ description: "Mentions légales de GLADS — Guillaume Laurent Architecture Dév
 
 Ce site est hébergé par **GitHub Pages**, service de **GitHub, Inc.** (filiale de Microsoft Corporation), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis — téléphone : +1 877 448 4820 — [github.com](https://github.com).
 
+### Mesure d'audience : stats.glads-code.fr
+
+L'outil de mesure d'audience du site (Matomo, voir « Mesure d'audience » plus bas), à l'adresse stats.glads-code.fr, est hébergé par **GLADS** elle-même, sur un serveur qu'elle exploite en France (coordonnées ci-dessus, rubrique « Éditeur du site »).
+
 ### Tests de débit : speed.glads-code.fr et speed.k8s.glads.fr
 
 Deux services de test de débit sont proposés :
