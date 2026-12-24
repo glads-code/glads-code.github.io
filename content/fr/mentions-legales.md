@@ -43,7 +43,7 @@ Partenaire infrastructure de GLADS, Infomaniak fournit :
 
 - le **nom de domaine** glads.fr et ses serveurs DNS ;
 - la **messagerie** contact@glads.fr ;
-- le **cloud souverain** (Infomaniak Public Cloud, hébergé en Suisse) sur lequel GLADS déploie ses projets et ceux de ses clients.
+- le **cloud souverain** (Infomaniak Public Cloud, hébergé en Suisse) sur lequel GLADS déploie ses projets.
 
 ## Propriété intellectuelle
 

@@ -7,12 +7,11 @@ params:
   partner_logo: "/img/infomaniak.svg"
   partner_banner: "img/infomaniak-public-cloud.png"
   partner_cta: "Découvrir Infomaniak Public Cloud"
-description: "GLADS fait confiance à Infomaniak pour son infrastructure cloud souverain, éco-responsable et haute performance. Hébergement cloud en Suisse, 100% énergies renouvelables, conforme RGPD."
+description: "GLADS a choisi Infomaniak, hébergeur suisse indépendant, pour son infrastructure cloud."
 ---
 
-GLADS déploie ses projets et ceux de ses clients sur **Infomaniak Public Cloud**, infrastructure cloud souveraine européenne combinant performance, sécurité et éthique numérique.
+GLADS déploie ses projets sur **Infomaniak Public Cloud**, le cloud public d'Infomaniak.
 
-- **Cloud souverain & RGPD** — Données hébergées en Suisse, juridiction européenne, aucun transfert hors UE
-- **100% énergies renouvelables** — Infrastructure alimentée à l'énergie hydraulique, bilan carbone maîtrisé
-- **Haute performance OpenStack** — Instances dédiées, stockage NVMe, réseau 10 Gbps, latence minimale
-- **Tarification transparente** — Sans coûts cachés, facturation à l'usage, sans engagement
+- **Hébergement en Suisse** — Pays reconnu par la Commission européenne comme offrant un niveau de protection des données adéquat
+- **OpenStack** — Plateforme de cloud ouverte, fondée sur des logiciels libres
+- **Facturation à l'usage** — Selon la grille tarifaire publiée par Infomaniak
