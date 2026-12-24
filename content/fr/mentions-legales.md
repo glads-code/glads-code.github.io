@@ -53,6 +53,13 @@ Partenaire infrastructure de GLADS, Infomaniak fournit :
 
 L'ensemble des contenus présents sur ce site (textes, images, logos, structure) est la propriété exclusive de GLADS, sauf mention contraire. Toute reproduction, même partielle, est interdite sans autorisation préalable écrite.
 
+Éléments de tiers utilisés sur ce site :
+
+- la police **Outfit** (© The Outfit Project Authors), sous licence [SIL Open Font License 1.1](https://openfontlicense.org) ;
+- les icônes **Bootstrap Icons** (© The Bootstrap Authors), sous [licence MIT](https://github.com/twbs/icons/blob/main/LICENSE) ;
+- le logo et la bannière d'**Infomaniak**, fournis par Infomaniak à ses affiliés ;
+- les noms de produits et de technologies cités (C#, .NET, Go, Rust, PostgreSQL, SQL Server, Oracle, Azure, Kubernetes, Docker, Git, Datadog, Matomo, LibreSpeed, Excalidraw…) sont des marques de leurs titulaires respectifs, citées seulement pour désigner les technologies employées.
+
 ## Protection des données personnelles (RGPD)
 
 Ce site ne dépose aucun cookie et ne contient aucun formulaire. Aucune ressource (police, script, image) n'est chargée depuis un site tiers : la seule ressource extérieure est l'outil de mesure d'audience décrit ci-dessous, hébergé par GLADS elle-même.
