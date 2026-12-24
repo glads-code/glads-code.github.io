@@ -67,7 +67,7 @@
             <div class="offer-cta">
                 <h2>Parlons de votre projet</h2>
                 <p>Un premier échange est gratuit et sans engagement.</p>
-                <a href="{{ printf "mailto:contact@glads.fr?subject=%s" (replace (urlquery .Title) "+" "%20") | safeURL }}" class="btn-primary">Me contacter {{ partial "icon.html" "bi/arrow-right" }}</a>
+                <a href="{{ printf "mailto:contact@glads.fr?subject=%s" (replace (urlquery .Title) "+" "%20") | safeURL }}" class="btn-primary">Contacter GLADS {{ partial "icon.html" "bi/arrow-right" }}</a>
                 {{ partial "contact-actions.html" . }}
             </div>
             <h2>Autres offres</h2>
