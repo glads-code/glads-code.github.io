@@ -391,6 +391,8 @@
 
         .sector-badge span { font-size: 0.85rem; color: var(--text-muted); }
 
+        #clients > p { color: var(--text-muted); text-align: center; max-width: 760px; margin: 0 auto 2rem; }
+
         /* Value */
         .value-sec {
             background: linear-gradient(135deg, rgba(59, 130, 246, 0.05), rgba(139, 92, 246, 0.05));
@@ -648,7 +650,7 @@
         <div class="nav-links">
             <a href="#expertises">Savoir-Faire</a>
             <a href="#tech">Technologies</a>
-            <a href="#clients">Références</a>
+            <a href="#clients">Expérience</a>
             <a href="#partenaires">Partenaires</a>
             <a href="#contact">Contact</a>
         </div>
@@ -657,7 +659,7 @@
             <div class="nav-menu-links">
                 <a href="#expertises">Savoir-Faire</a>
                 <a href="#tech">Technologies</a>
-                <a href="#clients">Références</a>
+                <a href="#clients">Expérience</a>
                 <a href="#partenaires">Partenaires</a>
                 <a href="#contact">Contact</a>
             </div>
@@ -717,7 +719,7 @@
     <!-- Références -->
     {{ with $refs }}
     <section id="clients" class="container" style="padding-top: 0;">
-        <h2 class="section-title">{{ .Title | replaceRE "consultants" "<span>consultants</span>" | safeHTML }}</h2>
+        <h2 class="section-title">{{ .Title | replaceRE "expérience" "<span>expérience</span>" | safeHTML }}</h2>
         {{ .Content }}
     </section>
     {{ end }}

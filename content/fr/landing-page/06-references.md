@@ -1,42 +1,39 @@
 ---
-title: Références de nos consultants
+title: Secteurs d'expérience
 weight: 55
 ---
 
+Secteurs dans lesquels Guillaume Laurent, fondateur de GLADS, a mené des missions de développement, d'architecture ou de conduite de projets informatiques :
+
 <div class="sectors-grid">
   <div class="sector-badge">
-    {{< icon "bi/truck" >}}
+    {{< icon "bi/airplane-engines" >}}
     <div>
-      <h4>Hopps Group / SPIR</h4>
-      <span>Logistique & distribution</span>
+      <h4>Aéronautique</h4>
     </div>
   </div>
   <div class="sector-badge">
     {{< icon "bi/hospital" >}}
     <div>
-      <h4>APHM</h4>
-      <span>Santé</span>
+      <h4>Santé</h4>
+    </div>
+  </div>
+  <div class="sector-badge">
+    {{< icon "bi/truck" >}}
+    <div>
+      <h4>Logistique et distribution</h4>
     </div>
   </div>
   <div class="sector-badge">
     {{< icon "bi/graph-up-arrow" >}}
     <div>
-      <h4>Seevibes</h4>
-      <span>Média & Analytics</span>
+      <h4>Médias et analyse de données</h4>
     </div>
   </div>
   <div class="sector-badge">
-    {{< icon "bi/airplane-engines" >}}
-    <div>
-      <h4>Airbus Helicopters</h4>
-      <span>Aéronautique</span>
-    </div>
-  </div>
-  <a class="sector-badge" href="https://www.coeurartichaut.fr" target="_blank" rel="noopener">
     {{< icon "bi/heart-pulse" >}}
     <div>
-      <h4>Cœur Artichaut</h4>
-      <span>Art-thérapie & bien-être</span>
+      <h4>Bien-être</h4>
     </div>
-  </a>
+  </div>
 </div>
