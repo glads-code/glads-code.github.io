@@ -100,7 +100,9 @@ Les seules données susceptibles d'être traitées sont celles que vous transmet
 
 Pour repérer rapidement les demandes qui attendent une réponse, les emails reçus sur [contact@glads.fr](mailto:contact@glads.fr) sont lus par un service d'intelligence artificielle, Claude, fourni par Anthropic, PBC (États-Unis). Seuls les en-têtes (expéditeur, destinataires, sujet) et le début du message (8 000 premiers caractères) lui sont transmis, uniquement pour classer l'email (« important » ou non) et, une fois par semaine, repérer les emails périmés (publicités, rendez-vous passés). L'option qui autorise Anthropic à utiliser ces échanges pour entraîner ses modèles est désactivée : Anthropic les conserve au plus 30 jours. Ces données peuvent donc être traitées aux États-Unis. Pour en savoir plus : [politique de confidentialité d'Anthropic](https://www.anthropic.com/legal/privacy).
 
-Lorsqu'un email est jugé important, son expéditeur et son sujet sont transmis à GLADS par un service de notification, sans mise en cache durable (12 heures au plus).
+Lorsqu'un email est jugé important, son expéditeur, son sujet et la raison de ce classement sont transmis à GLADS par un service de notification, sans mise en cache durable (12 heures au plus), et notés dans la liste des tâches de GLADS jusqu'à leur traitement.
+
+GLADS tient aussi un journal de l'adresse des expéditeurs et de la date de réception de leurs emails, conservé 3 ans. Ce journal et la liste des tâches sont enregistrés dans des dépôts privés de GitHub, Inc. (États-Unis), certifiée au titre du cadre de protection des données UE–États-Unis ; les lignes supprimées restent dans l'historique de ces dépôts.
 
 Durées de conservation : Anthropic, 30 jours au plus ; service de notification, 12 heures au plus ; sur l'ordinateur de GLADS, l'identifiant technique des emails triés est conservé 12 mois, et la liste des emails mis à la corbeille lors du nettoyage (expéditeur, sujet) 90 jours. Les emails eux-mêmes restent dans la messagerie tant que nécessaire au suivi de la relation.
 
