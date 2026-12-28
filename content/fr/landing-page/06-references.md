@@ -24,6 +24,6 @@ Secteurs dans lesquels le fondateur de GLADS a mené des missions de développem
   </li>
   <li class="sector-badge">
     {{< icon "bi/heart-pulse" >}}
-    <span>Bien-être</span>
+    <span>Bien-être : <a href="https://www.coeurartichaut.fr">Cœur Artichaut</a></span>
   </li>
 </ul>
