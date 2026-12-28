@@ -13,7 +13,7 @@ description: "Mentions légales de GLADS — Guillaume Laurent Architecture Dév
 - RCS : Draguignan 100 661 784
 - TVA intracommunautaire : FR17100661784
 - Siège social : 448 chemin des Terriers, 83470 Saint-Maximin-la-Sainte-Baume, France
-- Téléphone : [07 60 41 36 03](tel:+33760413603)
+- Téléphone : <a href="tel:+33760413603">07 60 41 36 03</a>
 - Email : [contact@glads.fr](mailto:contact@glads.fr)
 
 ## Directeur de la publication
