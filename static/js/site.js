@@ -19,11 +19,17 @@ document.addEventListener('click', async (e) => {
     const btn = e.target.closest('[data-copy]');
     if (!btn) return;
     const label = btn.querySelector('span');
+    // Zone role="status" : annonce le résultat aux lecteurs d'écran.
+    const statut = btn.parentElement.querySelector('[role="status"]');
     try {
         await navigator.clipboard.writeText(btn.dataset.copy);
         label.textContent = 'Adresse copiée';
     } catch {
         label.textContent = 'Sélectionnez l\'adresse';
     }
-    setTimeout(() => { label.textContent = 'Copier l\'adresse'; }, 2500);
+    statut.textContent = label.textContent;
+    setTimeout(() => {
+        label.textContent = 'Copier l\'adresse';
+        statut.textContent = '';
+    }, 2500);
 });

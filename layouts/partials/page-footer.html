@@ -1,0 +1,12 @@
+{{/* Pied de page commun à single.html, 404.html et veille/single.html. */}}
+    <footer>
+        <p>&copy; {{ now.Year }} GLADS — Guillaume Laurent Architecture Développement Sécurité</p>
+        <nav aria-label="Pages du site">
+            <ul class="footer-links">
+                <li><a href="{{ "/" | relURL }}">Accueil</a></li>
+                {{ range where .Site.RegularPages "Section" "offres" }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+                {{ end }}<li><a href="{{ "mentions-legales/" | relURL }}">Mentions légales</a></li>
+                <li><a href="mailto:contact@glads.fr">contact@glads.fr</a></li>
+            </ul>
+        </nav>
+    </footer>

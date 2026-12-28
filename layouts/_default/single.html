@@ -44,15 +44,15 @@
 <body>
     <a class="skip-link" href="#contenu">Aller au contenu</a>
 
-    <nav>
+    <header>
         <a href="{{ .Site.BaseURL }}" class="logo">
-            <img src="{{ "img/logo.png" | relURL }}" alt="Logo GLADS" class="logo-img">
+            <img src="{{ "img/logo.png" | relURL }}" alt="" class="logo-img">
             GLADS
         </a>
         <a href="{{ .Site.BaseURL }}" class="back-link">
             {{ partial "icon.html" "bi/arrow-left" }} Retour à l'accueil
         </a>
-    </nav>
+    </header>
 
     <main id="contenu">
         <div class="content-card">
@@ -60,7 +60,8 @@
             {{ .Content }}
             {{ with .Params.faq }}
             <h2 id="questions-frequentes">Questions fréquentes</h2>
-            {{ range . }}<p><strong>{{ .q }}</strong> {{ .r }}</p>
+            {{ range . }}<h3>{{ .q }}</h3>
+            <p>{{ .r }}</p>
             {{ end }}
             {{ end }}
             {{ if eq .Section "offres" }}
@@ -80,15 +81,7 @@
         </div>
     </main>
 
-    <footer>
-        <p>&copy; {{ now.Year }} GLADS — Guillaume Laurent Architecture Développement Sécurité</p>
-        <p style="margin-top: 0.5rem;">
-            <a href="{{ .Site.BaseURL }}">Accueil</a> ·
-            {{ range where .Site.RegularPages "Section" "offres" }}<a href="{{ .RelPermalink }}">{{ .Title }}</a> · {{ end }}
-            <a href="{{ "mentions-legales/" | relURL }}">Mentions légales</a> ·
-            <a href="mailto:contact@glads.fr">contact@glads.fr</a>
-        </p>
-    </footer>
+    {{ partial "page-footer.html" . }}
 
 </body>
 </html>

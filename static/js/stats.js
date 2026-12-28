@@ -29,6 +29,8 @@
         });
         bouton.hidden = false;
         affiche();
+        // Après le premier affichage : seuls les changements sont annoncés.
+        etat.setAttribute('role', 'status');
     });
 
     if (oppose()) return;

@@ -3,15 +3,15 @@ title: Maîtrise Technologique
 weight: 50
 ---
 
-<div class="tech-track">
-  <span class="tech-item">C# .NET</span>
-  <span class="tech-item">GoLang</span>
-  <span class="tech-item">Rust</span>
-  <span class="tech-item">PostgreSQL</span>
-  <span class="tech-item">SQL Server</span>
-  <span class="tech-item">Oracle</span>
-  <span class="tech-item">Azure</span>
-  <span class="tech-item">Kubernetes</span>
-  <span class="tech-item">Docker</span>
-  <span class="tech-item">Git</span>
-</div>
+<ul class="tech-track">
+  <li class="tech-item">C# .NET</li>
+  <li class="tech-item">GoLang</li>
+  <li class="tech-item">Rust</li>
+  <li class="tech-item">PostgreSQL</li>
+  <li class="tech-item">SQL Server</li>
+  <li class="tech-item">Oracle</li>
+  <li class="tech-item">Azure</li>
+  <li class="tech-item">Kubernetes</li>
+  <li class="tech-item">Docker</li>
+  <li class="tech-item">Git</li>
+</ul>

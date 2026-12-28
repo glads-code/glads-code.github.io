@@ -2,6 +2,24 @@
 
 Site Hugo (gabarits propres dans `layouts/`, sans thème ; police auto-hébergée dans `static/fonts/`, icônes SVG intégrées aux pages (`assets/icons/`, partial `icon.html`, shortcode `{{< icon "bi/nom" >}}`), aucune ressource tierce), déployé sur GitHub Pages par `.github/workflows/` à chaque push sur `main` (le dossier `public/` n'est pas versionné).
 
+## Accessibilité (RGAA 4.1.2)
+
+Objectif : respecter les critères du [RGAA](https://accessibilite.numerique.gouv.fr/) applicables au site (niveaux A et AA des WCAG 2.1) sur toutes les pages, `/veille/` comprise. C'est un choix de qualité ; le site n'affiche ni déclaration ni taux de conformité, qui supposeraient un audit complet avec des technologies d'assistance.
+
+Règles à tenir, avec le thème du RGAA :
+
+- **Images (1)** : icônes décoratives masquées (`icon.html`), logo en `alt=""` puisque « GLADS » est écrit à côté ; une image qui porte du texte le reprend dans son `alt`.
+- **Couleurs (3)** : contraste d'au moins 4,5:1 pour le texte, 3:1 pour le grand texte (24 px, ou 18,5 px en gras). Texte blanc seulement sur `--fill-primary` et `--fill-secondary`, pas sur les accents, trop clairs.
+- **Liens (6)** : intitulé compréhensible, complété au besoin par un texte `.visually-hidden` (« En savoir plus : … »).
+- **Scripts (7)** : tout s'utilise au clavier ; un changement d'état affiché sans rechargement est annoncé par un élément `role="status"`.
+- **Code (8)** : HTML valide, pas de `<style>` dans le corps de page.
+- **Structure (9)** : un seul `h1`, aucun niveau de titre sauté, `header`, `nav` nommé, `main` et `footer`, énumérations en `ul` ou `ol`.
+- **Présentation (10)** : liens dans un texte soulignés (la couleur seule ne suffit pas), focus visible, aucun défilement horizontal à 320 px de large ni perte de contenu à 200 %.
+- **Navigation (12)** : lien « Aller au contenu » en premier sur chaque page.
+- **Consultation (13)** : aucune animation automatique de plus de 5 secondes ; `prefers-reduced-motion` respecté.
+
+Contrôle avant de pousser un changement de gabarit, de style ou de structure : parcourir la page au clavier seul, la regarder à 320 px de large et à 200 %, relire son plan avec `lynx -dump`, calculer le contraste de toute nouvelle couleur.
+
 ## Section /veille/ (non référencée)
 
 - Résumés quotidiens de veille (`/veille/resumes/AAAA-MM-JJ/`), publiés pour être lus depuis les notifications ntfy. Sommaire : `/veille/`.
