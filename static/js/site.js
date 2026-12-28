@@ -10,6 +10,20 @@ document.addEventListener('mousemove', (e) => {
     card.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
 });
 
+// Menu mobile au clavier : Échap le referme et rend le focus à son bouton ;
+// il se referme aussi quand le focus passe à un élément hors du menu.
+document.addEventListener('keydown', (e) => {
+    const menu = document.querySelector('.nav-menu[open]');
+    if (e.key !== 'Escape' || !menu) return;
+    if (menu.contains(document.activeElement)) menu.querySelector('summary').focus();
+    menu.open = false;
+});
+document.addEventListener('focusout', (e) => {
+    const menu = e.target.closest('.nav-menu[open]');
+    // relatedTarget nul : clic sur une zone sans focus, ou lien cliqué sous Safari.
+    if (menu && e.relatedTarget && !menu.contains(e.relatedTarget)) menu.open = false;
+});
+
 document.addEventListener('click', async (e) => {
     // Menu mobile : se referme après le choix d'une rubrique.
     const menuLink = e.target.closest('.nav-menu a');
