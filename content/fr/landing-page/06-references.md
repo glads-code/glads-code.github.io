@@ -3,7 +3,7 @@ title: Secteurs d'expérience
 weight: 55
 ---
 
-Secteurs dans lesquels le fondateur de GLADS a mené des missions de développement, d'architecture ou de conduite de projets informatiques :
+Secteurs dans lesquels l'équipe de GLADS a mené des missions de développement, d'architecture ou de conduite de projets informatiques :
 
 <ul class="sectors-grid">
   <li class="sector-badge">
