@@ -9,10 +9,10 @@ faq:
   - q: "Pouvez-vous reprendre un logiciel existant ?"
     r: "Oui, après un audit rapide pour évaluer son état et les risques."
   - q: "À qui appartient le code ?"
-    r: "Le contrat vous cède les droits sur le code écrit pour vous ; les bibliothèques tierces gardent leur propre licence. Le code source et la documentation vous sont livrés."
+    r: "Cela dépend du projet, et c'est écrit dans le contrat : soit les droits sur le code écrit pour vous vous sont cédés, soit GLADS reste propriétaire du logiciel et vous accorde un droit d'utilisation. Le contrat précise aussi si le code source vous est remis. Les bibliothèques tierces gardent leur propre licence."
 ---
 
-**GLADS développe des logiciels métier, des applications web et des SaaS en C#/.NET, Go et Rust, par livraisons courtes. Le code source et la documentation vous sont livrés, avec les droits sur le code écrit pour vous.**
+**GLADS développe des logiciels métier, des applications web et des SaaS en C#/.NET, Go et Rust, par livraisons courtes. La documentation vous est livrée, et le contrat précise les droits sur le code dès le départ.**
 
 Un logiciel métier, une application web ou un produit SaaS doit durer. GLADS conçoit et développe des logiciels maintenables, testés et performants, en C#/.NET, Go, Rust ou C.
 
