@@ -31,7 +31,7 @@ Votre application ralentit, chaque évolution coûte plus cher que la précéden
 
 ## Démarche
 
-1. **Échange initial** (gratuit) pour comprendre votre contexte et vos contraintes.
+1. **Premier échange de 30 minutes**, gratuit et sans engagement, pour comprendre votre contexte et vos contraintes.
 2. **Audit** : quelques jours d'analyse sur site ou à distance.
 3. **Restitution** : un rapport clair, des recommandations chiffrées et un plan d'action.
 4. **Accompagnement** (optionnel) : mise en œuvre aux côtés de vos équipes.
